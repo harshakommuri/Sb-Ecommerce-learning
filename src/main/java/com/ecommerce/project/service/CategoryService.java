@@ -6,6 +6,6 @@ import java.util.List;
 public interface CategoryService {
 
     List<category> getAllCategories();
-
     void createCategory(category category);
+    void deleteCategory(Long categoryID);
 }
